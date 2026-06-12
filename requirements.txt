@@ -1,0 +1,14 @@
+streamlit
+pandas
+openpyxl
+xlrd
+numpy
+langchain
+langchain-openai
+langchain-experimental
+langchain-community
+plotly
+langchain-google-genai
+PyPDF2
+tabulate
+python-dotenv
